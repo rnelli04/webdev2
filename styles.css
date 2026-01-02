@@ -1,0 +1,77 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f2f6fb;   /* light background */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+/* Headings */
+h1 {
+    color: #1a237e;
+    text-align: center;
+}
+
+h3 {
+    color: #283593;
+}
+
+/* Paragraphs */
+p {
+    color: #333333;
+    line-height: 1.6;
+    padding: 5px;
+}
+
+/* Tables */
+table {
+    background-color: white;
+    border-collapse: collapse;
+}
+
+/* Table borders */
+table, th, td {
+    border: 1px solid #cccccc;
+}
+
+/* Table headings */
+th {
+    background-color: #e3eafc;
+    padding: 8px;
+    color: #1a237e;
+}
+
+/* Table cells */
+td {
+    padding: 8px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+/* Link hover effect */
+a:hover {
+    color: #d32f2f;
+    text-decoration: underline;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: auto;
+}
+
+/* Lists */
+ul {
+    margin-left: 20px;
+}
+
+li {
+    padding: 4px;
+}
+    
